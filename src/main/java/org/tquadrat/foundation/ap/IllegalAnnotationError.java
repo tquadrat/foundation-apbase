@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2023 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -19,6 +19,7 @@ package org.tquadrat.foundation.ap;
 
 import static org.apiguardian.api.API.Status.STABLE;
 import static org.tquadrat.foundation.lang.Objects.requireNonNullArgument;
+import static org.tquadrat.foundation.lang.Objects.requireNotBlankArgument;
 
 import java.io.Serial;
 import java.lang.annotation.Annotation;
@@ -27,16 +28,16 @@ import org.apiguardian.api.API;
 import org.tquadrat.foundation.annotation.ClassVersion;
 
 /**
- *  Signals an incorrect use of an annotations.
+ *  <p>{@summary Signals an incorrect use of an annotation.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: IllegalAnnotationError.java 1061 2023-09-25 16:32:43Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: IllegalAnnotationError.java 1309 2026-11-28 09:37:20Z tquadrat $
  *  @since 0.1.0
  *
  *  @UMLGraph.link
  */
 @SuppressWarnings( "ClassWithTooManyConstructors" )
-@ClassVersion( sourceVersion = "$Id: IllegalAnnotationError.java 1061 2023-09-25 16:32:43Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: IllegalAnnotationError.java 1309 2026-11-28 09:37:20Z tquadrat $" )
 @API( status = STABLE, since = "0.1.0" )
 public final class IllegalAnnotationError extends AnnotationProcessingError
 {
@@ -44,7 +45,8 @@ public final class IllegalAnnotationError extends AnnotationProcessingError
     ====** Static Initialisations **===========================================
         \*------------------------*/
     /**
-     *  The serial version UID for objects of this class: {@value}.
+     *  <p>{@summary The serial version UID for objects of this class:
+     *  {@value}.}</p>
      */
     @Serial
     private static final long serialVersionUID = 2397757838147693218L;
@@ -53,14 +55,14 @@ public final class IllegalAnnotationError extends AnnotationProcessingError
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new {@code IllegalAnnotationError} instance.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  message The message for the error.
      */
     public IllegalAnnotationError( final String message ) { super( requireNonNullArgument( message, "message" ) ); }
 
     /**
-     *  Creates a new {@code IllegalAnnotationError} instance.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  <A> The type of the illegal annotation.
      *  @param  annotation  The invalid annotation.
@@ -71,17 +73,20 @@ public final class IllegalAnnotationError extends AnnotationProcessingError
     }   //  IllegalAnnotationError()
 
     /**
-     *  Creates a new {@code IllegalAnnotationError} instance.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  annotationClass The class of the invalid annotation.
      */
     public IllegalAnnotationError( final Class<? extends Annotation> annotationClass )
     {
-        this( "Annotation '%s' is illegal".formatted( requireNonNullArgument( annotationClass, "annotationClass" ).getName() ) );
+        final var message = """
+            Annotation "%s" is illegal here\
+            """.formatted( requireNonNullArgument( annotationClass, "annotationClass" ).getName() );
+        this( message );
     }   //  IllegalAnnotationError()
 
     /**
-     *  Creates a new {@code IllegalAnnotationError} instance.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  <A> The type of the illegal annotation.
      *  @param  message The message for the error.
@@ -93,18 +98,21 @@ public final class IllegalAnnotationError extends AnnotationProcessingError
     }   //  IllegalAnnotationError()
 
     /**
-     *  Creates a new {@code IllegalAnnotationError} instance.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  message The message for the error.
      *  @param  annotationClass The class of the invalid annotation.
      */
     public IllegalAnnotationError( final String message, final Class<? extends Annotation> annotationClass )
     {
-        this( "Annotation '%s' is illegal: %s".formatted( requireNonNullArgument( annotationClass, "annotationClass" ).getName(), requireNonNullArgument( message, "message" ) ) );
+        final var exceptionMessage = """
+            Annotation "%1$s" is illegal:%2$s\
+            """.formatted( requireNonNullArgument( annotationClass, "annotationClass" ).getName(), requireNotBlankArgument( message, "message" ) );
+        this( exceptionMessage );
     }   //  IllegalAnnotationError()
 
     /**
-     *  Creates a new {@code IllegalAnnotationError} instance.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  message The message for the error.
      *  @param  cause   The root exception for this error.

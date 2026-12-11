@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * Copyright © 2002-2024 by Thomas Thrien.
+ * Copyright © 2002-2026 by Thomas Thrien.
  * All Rights Reserved.
  * ============================================================================
  *
@@ -27,16 +27,16 @@ import org.apiguardian.api.API;
 import org.tquadrat.foundation.annotation.ClassVersion;
 
 /**
- *  The error that will be thrown when there is a general problem with the
- *  annotation processing.
+ *  <p>{@summary The error that will be thrown when there is a general problem
+ *  with the annotation processing.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: AnnotationProcessingError.java 1258 2026-06-04 18:33:06Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: AnnotationProcessingError.java 1309 2026-11-28 09:37:20Z tquadrat $
  *  @since 0.1.0
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: AnnotationProcessingError.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: AnnotationProcessingError.java 1309 2026-11-28 09:37:20Z tquadrat $" )
 @API( status = STABLE, since = "0.1.0" )
 public sealed class AnnotationProcessingError extends Error
     permits CodeGenerationError, IllegalAnnotationError
@@ -45,7 +45,8 @@ public sealed class AnnotationProcessingError extends Error
     ====** Static Initialisations **===========================================
         \*------------------------*/
     /**
-     *  The serial version UID for objects of this class: {@value}.
+     *  <p>{@summary The serial version UID for objects of this class:
+     *  {@value}.}</p>
      *
      *  @hidden
      */
@@ -56,17 +57,18 @@ public sealed class AnnotationProcessingError extends Error
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Constructs a new error with {@null} as its detail message. The
-     *  cause is not initialised, and may subsequently be initialised by a call
-     *  to
-     *  {@link #initCause}.
+     *  <p>{@summary Constructs a new error with {@null} as its detail
+     *  message.} The cause is not initialised, and may subsequently be
+     *  initialised by a call to
+     *  {@link #initCause}.</p>
      */
     public AnnotationProcessingError() { super(); }
 
     /**
-     *  Constructs a new error with the specified detail message. The cause is
-     *  not initialised, and may subsequently be initialised by a call to
-     *  {@link #initCause}.
+     *  <p>{@summary Constructs a new error with the specified detail message.}
+     *  The cause is not initialised, and may subsequently be initialised by a
+     *  call to
+     *  {@link #initCause}.</p>
      *
      *  @param  message The detail message. It is saved for later retrieval by
      *      the

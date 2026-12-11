@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2021 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -16,8 +16,8 @@
  */
 
 /**
- *  The base components for annotation processors for the Foundation Library
- *  module.
+ *  <p>{@summary The base components for annotation processors for the
+ *  Foundation Library module.}</p>
  */
 
 package org.tquadrat.foundation.ap;

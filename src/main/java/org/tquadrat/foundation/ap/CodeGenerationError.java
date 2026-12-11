@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2024 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -26,16 +26,16 @@ import org.apiguardian.api.API;
 import org.tquadrat.foundation.annotation.ClassVersion;
 
 /**
- *  The error that will be thrown when there is a problem with the code
- *  generation during annotation processing.
+ *  <p>{@summary The error that will be thrown when there is a problem with the
+ *  code generation during annotation processing.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: CodeGenerationError.java 1258 2026-06-04 18:33:06Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: CodeGenerationError.java 1309 2026-11-28 09:37:20Z tquadrat $
  *  @since 0.0.1
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: CodeGenerationError.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: CodeGenerationError.java 1309 2026-11-28 09:37:20Z tquadrat $" )
 @API( status = STABLE, since = "0.0.1" )
 public final class CodeGenerationError extends AnnotationProcessingError
 {
@@ -43,7 +43,8 @@ public final class CodeGenerationError extends AnnotationProcessingError
     ====** Static Initialisations **===========================================
         \*------------------------*/
     /**
-     *  The serial version UID for objects of this class: {@value}.
+     *  <p>{@summary The serial version UID for objects of this class:
+     *  {@value}.}</p>
      *
      *  @hidden
      */
@@ -54,17 +55,18 @@ public final class CodeGenerationError extends AnnotationProcessingError
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Constructs a new error with {@null} as its detail message. The
-     *  cause is not initialised, and may subsequently be initialised by a call
-     *  to
-     *  {@link #initCause}.
+     *  <p>{@summary Constructs a new error with {@null} as its detail
+     *  message.} The cause is not initialised, and may subsequently be
+     *  initialised by a call to
+     *  {@link #initCause}.</p>
      */
     public CodeGenerationError() { super(); }
 
     /**
-     *  Constructs a new error with the specified detail message. The cause is
-     *  not initialised, and may subsequently be initialised by a call to
-     *  {@link #initCause}.
+     *  <p>{@summary Constructs a new error with the specified detail message.}
+     *  The cause is not initialised, and may subsequently be initialised by a
+     *  call to
+     *  {@link #initCause}.</p>
      *
      *  @param  message The detail message. It is saved for later retrieval by
      *      the
@@ -74,9 +76,10 @@ public final class CodeGenerationError extends AnnotationProcessingError
     public CodeGenerationError( final String message ) { super( requireNonNullArgument( message, "message" ) ); }
 
     /**
-     *  Constructs a new error with the specified detail message and cause.<br>
-     *  <br>Note that the detail message associated with {@code cause} is
-     *  <i>not</i> automatically incorporated in this error's detail message.
+     *  <p>{@summary Constructs a new error with the specified detail message
+     *  and cause.}</p>
+     *  <p>Note that the detail message associated with {@code cause} is
+     *  <i>not</i> automatically incorporated in this error's detail message.</p>
      *
      *  @param  message The detail message (which is saved for later retrieval
      *      by the
@@ -90,12 +93,13 @@ public final class CodeGenerationError extends AnnotationProcessingError
     public CodeGenerationError( final String message, final Throwable cause ) { super( requireNonNullArgument( message, "message" ), cause ); }
 
     /**
-     *  Constructs a new error with the specified cause and a detail message of
-     *  {@code (cause==null ? null : cause.toString())} (which typically
-     *  contains the class and detail message of {@code cause}).<br>
-     *  <br>This constructor is useful for errors that are little more than
+     *  <p>{@summary Constructs a new error with the specified cause and a
+     *  detail message of {@code (cause==null ? null : cause.toString())}
+     *  (which typically contains the class and detail message of {@code
+     *  cause})}.</p>
+     *  <p>This constructor is useful for errors that are little more than
      *  wrappers for other instances of
-     *  {@linkplain Throwable}.
+     *  {@linkplain Throwable}.</p>
      *
      *  @param  cause   The cause (which is saved for later retrieval by the
      *      {@link #getCause()}

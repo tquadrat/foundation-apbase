@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2025 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -44,15 +44,16 @@ import org.apiguardian.api.API;
 import org.tquadrat.foundation.annotation.ClassVersion;
 
 /**
- *  The specification for a set of helpers for annotation processing.
+ *  <p>{@summary The specification for a set of helpers for annotation
+ *  processing.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: APHelper.java 1258 2026-06-04 18:33:06Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: APHelper.java 1309 2026-11-28 09:37:20Z tquadrat $
  *  @since 0.1.0
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: APHelper.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: APHelper.java 1309 2026-11-28 09:37:20Z tquadrat $" )
 @API( status = STABLE, since = "0.1.0" )
 public interface APHelper extends Messager, ProcessingEnvironment
 {
@@ -73,13 +74,13 @@ public interface APHelper extends Messager, ProcessingEnvironment
     public boolean addDebugOutput();
 
     /**
-     *  Retrieves the
+     *  <p>{@summary Retrieves the
      *  {@link AnnotationMirror}
      *  for the given annotation
      *  from the given
      *  {@link Element}
      *  instance. Only declared annotations are considered, not the inherited
-     *  ones.
+     *  ones.}</p>
      *
      *  @param  element The element.
      *  @param  annotationClass The annotation to look for.
@@ -134,7 +135,8 @@ public interface APHelper extends Messager, ProcessingEnvironment
     }   //  getAnnotationMirror()
 
     /**
-     *  Retrieves the annotation value from the given annotation mirror.
+     *  <p>{@summary Retrieves the annotation value from the given annotation
+     *  mirror.}</p>
      *
      *  @param  annotationMirror    The annotation mirror.
      *  @return An instance of
@@ -150,8 +152,8 @@ public interface APHelper extends Messager, ProcessingEnvironment
     }   //  getAnnotationValue()
 
     /**
-     *  Retrieves the annotation value with the given name from the given
-     *  annotation mirror.
+     *  <p>{@summary Retrieves the annotation value with the given name from
+     *  the given annotation mirror.}</p>
      *
      *  @param  annotationMirror    The annotation mirror.
      *  @param  name    The name of the desired value.
@@ -239,7 +241,8 @@ public interface APHelper extends Messager, ProcessingEnvironment
     }   //  getTypeMirrorFromAnnotationValue()
 
     /**
-     *  Checks whether the given element has the given annotation.
+     *  <p>{@summary Checks whether the given element has the given
+     *  annotation.}</p>
      *
      *  @note If the retention for the given annotation is not
      *      {@link java.lang.annotation.RetentionPolicy#RUNTIME RUNTIME}
@@ -264,11 +267,11 @@ public interface APHelper extends Messager, ProcessingEnvironment
     }   //  hasAnnotation()
 
     /**
-     *  Determines whether the given instance of
+     *  <p>{@summary Determines whether the given instance of
      *  {@link TypeMirror}
      *  is for an
      *  {@link Enum}
-     *  type.
+     *  type.}</p>
      *
      *  @param  type    The type to check.
      *  @return {@true} if the given type is an {@code Enum} type,
@@ -335,8 +338,8 @@ public interface APHelper extends Messager, ProcessingEnvironment
     public List<? extends TypeMirror> retrieveGenericTypes( final TypeMirror type );
 
     /**
-     *  Retrieves the interfaces are that implemented or extended by the given
-     *  type element.
+     *  <p>{@summary Retrieves the interfaces are that implemented or extended
+     *  by the given type element.}</p>
      *
      *  @param  typeElement The type element to inspect.
      *  @param  interfaces  The already retrieved interfaces.

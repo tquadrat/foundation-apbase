@@ -8,7 +8,6 @@
 <meta name="description" content="declaration: package: org.tquadrat.foundation.ap, class: APBase">
 <meta name="generator" content="javadoc/ClassWriter">
 <meta name="keywords" content="org.tquadrat.foundation.ap.APBase class">
-<meta name="keywords" content="PACKAGE_NAME">
 <meta name="keywords" content="ADD_DEBUG_OUTPUT">
 <meta name="keywords" content="MAVEN_GOAL">
 <meta name="keywords" content="MSG_AnnotationOnlyForFields">
@@ -17,6 +16,7 @@
 <meta name="keywords" content="MSG_MultipleElements">
 <meta name="keywords" content="MSG_MultipleFields">
 <meta name="keywords" content="MSG_StringConstantRequired">
+<meta name="keywords" content="PACKAGE_NAME">
 <meta name="keywords" content="m_AddDebugOutput">
 <meta name="keywords" content="m_ElementUtils">
 <meta name="keywords" content="m_Environment">
@@ -60,7 +60,7 @@ loadScripts(document, 'script');</script>
 <noscript>
 <div>JavaScript is disabled on your browser.</div>
 </noscript>
-<header role="banner"><div style="overflow:auto;"><img src="../../../../resources/tquadrat_logo.jpg" alt="tquadrat.org"style="float:right;"><div style="font-family:sans-serif;font-size:40px;font-weight:bold;padding-left:30px;"><p>tquadrat's <i>Foundation</i> Library<br>org.tquadrat.foundation.apbase 0.25.16 API</p></div>      <p>Build: 2026-11-24T01:11:19.931138896Z[UTC]</p>      </div>
+<header role="banner"><div style="overflow:auto;"><img src="../../../../resources/tquadrat_logo.jpg" alt="tquadrat.org"style="float:right;"><div style="font-family:sans-serif;font-size:40px;font-weight:bold;padding-left:30px;"><p>tquadrat's <i>Foundation</i> Library<br>org.tquadrat.foundation.apbase 0.25.16 API</p></div>      <p>Build: 2026-12-11T19:44:32.167419185Z[UTC]</p>      </div>
 <nav role="navigation">
 <!-- ========= START OF TOP NAVBAR ======= -->
 <div class="top-nav" id="navbar-top">
@@ -100,7 +100,6 @@ loadScripts(document, 'script');</script>
 <li><a href="#method-summary" tabindex="0">Method Summary</a></li>
 <li><a href="#field-detail" tabindex="0">Field Details</a>
 <ol class="toc-list">
-<li><a href="#PACKAGE_NAME" tabindex="0">PACKAGE_NAME</a></li>
 <li><a href="#ADD_DEBUG_OUTPUT" tabindex="0">ADD_DEBUG_OUTPUT</a></li>
 <li><a href="#MAVEN_GOAL" tabindex="0">MAVEN_GOAL</a></li>
 <li><a href="#MSG_AnnotationOnlyForFields" tabindex="0">MSG_AnnotationOnlyForFields</a></li>
@@ -109,6 +108,7 @@ loadScripts(document, 'script');</script>
 <li><a href="#MSG_MultipleElements" tabindex="0">MSG_MultipleElements</a></li>
 <li><a href="#MSG_MultipleFields" tabindex="0">MSG_MultipleFields</a></li>
 <li><a href="#MSG_StringConstantRequired" tabindex="0">MSG_StringConstantRequired</a></li>
+<li><a href="#PACKAGE_NAME" tabindex="0">PACKAGE_NAME</a></li>
 <li><a href="#m_AddDebugOutput" tabindex="0">m_AddDebugOutput</a></li>
 <li><a href="#m_ElementUtils" tabindex="0">m_ElementUtils</a></li>
 <li><a href="#m_Environment" tabindex="0">m_Environment</a></li>
@@ -171,19 +171,19 @@ loadScripts(document, 'script');</script>
 </dl>
 <hr>
 <div class="horizontal-scroll">
-<div class="type-signature"><span class="annotations"><a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">@ClassVersion</a>(<a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html#sourceVersion()" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">sourceVersion</a>="$Id: APBase.java 1151 2025-10-01 21:32:15Z tquadrat $")
+<div class="type-signature"><span class="annotations"><a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">@ClassVersion</a>(<a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html#sourceVersion()" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">sourceVersion</a>="$Id: APBase.java 1309 2026-11-28 09:37:20Z tquadrat $")
 <a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.html" title="class or interface in org.apiguardian.api" class="external-link">@API</a>(<a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.html#status()" title="class or interface in org.apiguardian.api" class="external-link">status</a>=<a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.Status.html#STABLE" title="class or interface in org.apiguardian.api" class="external-link">STABLE</a>,
      <a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.html#since()" title="class or interface in org.apiguardian.api" class="external-link">since</a>="0.1.0")
 </span><span class="modifiers">public abstract class </span><span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-77">APBase</a></span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>
 implements <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/Processor.html" title="class or interface in javax.annotation.processing" class="external-link">Processor</a>, <a href="APHelper.html" title="interface in org.tquadrat.foundation.ap">APHelper</a></span></div>
-<div class="block">The abstract base class for annotation processors for the Foundation
-Library.</div>
+<div class="block"><p>The abstract base class for annotation processors for the
+Foundation Library.</p></div>
 <dl class="notes">
-<dt>Extauthor:</dt>
-<dd>Thomas Thrien - thomas.thrien@tquadrat.org</dd>
+<dt><span class="simpleTagLabel">Author:</span></dt>
+  <dd>Thomas Thrien (<a href="mailto:thomas.thrien@tquadrat.org">thomas.thrien@tquadrat.org</a>)</dd>
 <dt>Version:</dt>
-<dd>$Id: APBase.java 1151 2025-10-01 21:32:15Z tquadrat $</dd>
+<dd>$Id: APBase.java 1309 2026-11-28 09:37:20Z tquadrat $</dd>
 <dt>Since:</dt>
 <dd>0.1.0</dd>
 
@@ -221,8 +221,8 @@ Library.</div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#ADD_DEBUG_OUTPUT" class="member-name-link">ADD_DEBUG_OUTPUT</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The name of the annotation processor option that enables the emission
-of some debug information into the generated code: "org.tquadrat.foundation.ap.addDebugOutput".</div>
+<div class="block">The name of the annotation processor option that enables
+the emission of some debug information into the generated code: "org.tquadrat.foundation.ap.addDebugOutput".</div>
 </div>
 <div class="col-first odd-row-color"><code>private boolean</code></div>
 <div class="col-second odd-row-color"><code><a href="#m_AddDebugOutput" class="member-name-link">m_AddDebugOutput</a></code></div>
@@ -270,13 +270,13 @@ that is used to report errors, warnings, and other notices.</div>
 <div class="col-first odd-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#MAVEN_GOAL" class="member-name-link">MAVEN_GOAL</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The name of the annotation processor option for the currently active
-Maven goal: "org.tquadrat.foundation.ap.maven.goal".</div>
+<div class="block">The name of the annotation processor option for the
+currently active Maven goal: "org.tquadrat.foundation.ap.maven.goal".</div>
 </div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#MSG_AnnotationOnlyForFields" class="member-name-link">MSG_AnnotationOnlyForFields</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">Message: "%s: Only fields may be annotated with \'%s\'".</div>
+<div class="block">Message: "%1$s: Only fields may be annotated with \"%2$s\"".</div>
 </div>
 <div class="col-first odd-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#MSG_FieldsOnly" class="member-name-link">MSG_FieldsOnly</a></code></div>
@@ -286,30 +286,31 @@ Maven goal: "org.tquadrat.foundation.ap.maven.goal".</div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#MSG_IllegalAnnotationUse" class="member-name-link">MSG_IllegalAnnotationUse</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The message that indicates the illegal use of an annotation: "%s: Illegal use of annotation \'%s\'".</div>
+<div class="block">The message that indicates the illegal use of an
+annotation: "%1$s: Illegal use of annotation \"%2$s\"".</div>
 </div>
 <div class="col-first odd-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#MSG_MultipleElements" class="member-name-link">MSG_MultipleElements</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The message that indicates that more than one element is annotated with
-the given annotation: "%1$s: Multiple elements are annotated with \'%2$s\'".</div>
+<div class="block">The message that indicates that more than one element is
+annotated with the given annotation: "%1$s: Multiple elements are annotated with \"%2$s\"".</div>
 </div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#MSG_MultipleFields" class="member-name-link">MSG_MultipleFields</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The message that indicates that more than one field is annotated with
-the given annotation: "%1$s: Multiple fields are annotated with \'%2$s\'".</div>
+<div class="block">The message that indicates that more than one field is
+annotated with the given annotation: "%1$s: Multiple fields are annotated with \"%2$s\"".</div>
 </div>
 <div class="col-first odd-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#MSG_StringConstantRequired" class="member-name-link">MSG_StringConstantRequired</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The message that indicates that a String constant is required:
-"\'%s\' needs to be a String constant".</div>
+<div class="block">The message that indicates that a String constant is
+required: "\"%1$s\" needs to be a String constant".</div>
 </div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#PACKAGE_NAME" class="member-name-link">PACKAGE_NAME</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The name for sub-package that holds the generated configuration bean
+<div class="block">The name for the sub-package that holds generated
 classes: "generated".</div>
 </div>
 </div>
@@ -460,8 +461,8 @@ annotation.</div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#retrieveInterfaces(javax.lang.model.element.TypeElement,java.util.Set)" class="member-name-link">retrieveInterfaces</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/element/TypeElement.html" title="class or interface in javax.lang.model.element" class="external-link">TypeElement</a>&nbsp;typeElement,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Set.html" title="class or interface in java.util" class="external-link">Set</a>&lt;? super <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/element/TypeElement.html" title="class or interface in javax.lang.model.element" class="external-link">TypeElement</a>&gt;&nbsp;interfaces)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Retrieves the interfaces are that implemented or extended by the given
-type element.</div>
+<div class="block">Retrieves the interfaces are that implemented or extended
+by the given type element.</div>
 </div>
 </div>
 </div>
@@ -490,30 +491,12 @@ type element.</div>
 <h2>Field Details</h2>
 <ul class="member-list">
 <li>
-<section class="detail" id="PACKAGE_NAME">
-<h3>PACKAGE_NAME</h3>
-<div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-89">PACKAGE_NAME</a></span></div>
-<div class="block">The name for sub-package that holds the generated configuration bean
-classes: "generated".</div>
-<dl class="notes">
-<dt>See Also:</dt>
-<dd>
-<ul class="tag-list">
-<li><a href="../../../../constant-values.html#org.tquadrat.foundation.ap.APBase.PACKAGE_NAME">Constant Field Values</a></li>
-</ul>
-</dd>
-</dl>
-</div>
-</section>
-</li>
-<li>
 <section class="detail" id="ADD_DEBUG_OUTPUT">
 <h3>ADD_DEBUG_OUTPUT</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-95">ADD_DEBUG_OUTPUT</a></span></div>
-<div class="block">The name of the annotation processor option that enables the emission
-of some debug information into the generated code: "org.tquadrat.foundation.ap.addDebugOutput".</div>
+<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-89">ADD_DEBUG_OUTPUT</a></span></div>
+<div class="block"><p>The name of the annotation processor option that enables
+the emission of some debug information into the generated code: "org.tquadrat.foundation.ap.addDebugOutput".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -529,9 +512,9 @@ of some debug information into the generated code: "org.tquadrat.foundation.ap.a
 <section class="detail" id="MAVEN_GOAL">
 <h3>MAVEN_GOAL</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-101">MAVEN_GOAL</a></span></div>
-<div class="block">The name of the annotation processor option for the currently active
-Maven goal: "org.tquadrat.foundation.ap.maven.goal".</div>
+<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-95">MAVEN_GOAL</a></span></div>
+<div class="block"><p>The name of the annotation processor option for the
+currently active Maven goal: "org.tquadrat.foundation.ap.maven.goal".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -547,8 +530,8 @@ Maven goal: "org.tquadrat.foundation.ap.maven.goal".</div>
 <section class="detail" id="MSG_AnnotationOnlyForFields">
 <h3>MSG_AnnotationOnlyForFields</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-106">MSG_AnnotationOnlyForFields</a></span></div>
-<div class="block">Message: "%s: Only fields may be annotated with \'%s\'".</div>
+<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-100">MSG_AnnotationOnlyForFields</a></span></div>
+<div class="block"><p>Message: "%1$s: Only fields may be annotated with \"%2$s\"".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -564,8 +547,8 @@ Maven goal: "org.tquadrat.foundation.ap.maven.goal".</div>
 <section class="detail" id="MSG_FieldsOnly">
 <h3>MSG_FieldsOnly</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-111">MSG_FieldsOnly</a></span></div>
-<div class="block">Message: "Only allowed for fields".</div>
+<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-107">MSG_FieldsOnly</a></span></div>
+<div class="block"><p>Message: "Only allowed for fields".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -581,8 +564,9 @@ Maven goal: "org.tquadrat.foundation.ap.maven.goal".</div>
 <section class="detail" id="MSG_IllegalAnnotationUse">
 <h3>MSG_IllegalAnnotationUse</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-116">MSG_IllegalAnnotationUse</a></span></div>
-<div class="block">The message that indicates the illegal use of an annotation: "%s: Illegal use of annotation \'%s\'".</div>
+<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-113">MSG_IllegalAnnotationUse</a></span></div>
+<div class="block"><p>The message that indicates the illegal use of an
+annotation: "%1$s: Illegal use of annotation \"%2$s\"".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -598,9 +582,9 @@ Maven goal: "org.tquadrat.foundation.ap.maven.goal".</div>
 <section class="detail" id="MSG_MultipleElements">
 <h3>MSG_MultipleElements</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-122">MSG_MultipleElements</a></span></div>
-<div class="block">The message that indicates that more than one element is annotated with
-the given annotation: "%1$s: Multiple elements are annotated with \'%2$s\'".</div>
+<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-121">MSG_MultipleElements</a></span></div>
+<div class="block"><p>The message that indicates that more than one element is
+annotated with the given annotation: "%1$s: Multiple elements are annotated with \"%2$s\"".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -616,9 +600,9 @@ the given annotation: "%1$s: Multiple elements are annotated with \'%2$s\'".</di
 <section class="detail" id="MSG_MultipleFields">
 <h3>MSG_MultipleFields</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-128">MSG_MultipleFields</a></span></div>
-<div class="block">The message that indicates that more than one field is annotated with
-the given annotation: "%1$s: Multiple fields are annotated with \'%2$s\'".</div>
+<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-129">MSG_MultipleFields</a></span></div>
+<div class="block"><p>The message that indicates that more than one field is
+annotated with the given annotation: "%1$s: Multiple fields are annotated with \"%2$s\"".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -634,9 +618,9 @@ the given annotation: "%1$s: Multiple fields are annotated with \'%2$s\'".</div>
 <section class="detail" id="MSG_StringConstantRequired">
 <h3>MSG_StringConstantRequired</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-134">MSG_StringConstantRequired</a></span></div>
-<div class="block">The message that indicates that a String constant is required:
-"\'%s\' needs to be a String constant".</div>
+<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-137">MSG_StringConstantRequired</a></span></div>
+<div class="block"><p>The message that indicates that a String constant is
+required: "\"%1$s\" needs to be a String constant".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -649,10 +633,28 @@ the given annotation: "%1$s: Multiple fields are annotated with \'%2$s\'".</div>
 </section>
 </li>
 <li>
+<section class="detail" id="PACKAGE_NAME">
+<h3>PACKAGE_NAME</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-145">PACKAGE_NAME</a></span></div>
+<div class="block"><p>The name for the sub-package that holds generated
+classes: "generated".</p></div>
+<dl class="notes">
+<dt>See Also:</dt>
+<dd>
+<ul class="tag-list">
+<li><a href="../../../../constant-values.html#org.tquadrat.foundation.ap.APBase.PACKAGE_NAME">Constant Field Values</a></li>
+</ul>
+</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
 <section class="detail" id="m_AddDebugOutput">
 <h3>m_AddDebugOutput</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-143">m_AddDebugOutput</a></span></div>
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-154">m_AddDebugOutput</a></span></div>
 <div class="block">The flag that indicates whether some debug information should be
 emitted to the generated code.</div>
 </div>
@@ -662,7 +664,7 @@ emitted to the generated code.</div>
 <section class="detail" id="m_ElementUtils">
 <h3>m_ElementUtils</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/util/Elements.html" title="class or interface in javax.lang.model.util" class="external-link">Elements</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-148">m_ElementUtils</a></span></div>
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/util/Elements.html" title="class or interface in javax.lang.model.util" class="external-link">Elements</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-159">m_ElementUtils</a></span></div>
 <div class="block">The implementation of some utility methods for operating on elements.</div>
 </div>
 </section>
@@ -671,7 +673,7 @@ emitted to the generated code.</div>
 <section class="detail" id="m_Environment">
 <h3>m_Environment</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/ProcessingEnvironment.html" title="class or interface in javax.annotation.processing" class="external-link">ProcessingEnvironment</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-153">m_Environment</a></span></div>
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/ProcessingEnvironment.html" title="class or interface in javax.annotation.processing" class="external-link">ProcessingEnvironment</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-164">m_Environment</a></span></div>
 <div class="block">The processing environment.</div>
 </div>
 </section>
@@ -680,7 +682,7 @@ emitted to the generated code.</div>
 <section class="detail" id="m_Filer">
 <h3>m_Filer</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/Filer.html" title="class or interface in javax.annotation.processing" class="external-link">Filer</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-158">m_Filer</a></span></div>
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/Filer.html" title="class or interface in javax.annotation.processing" class="external-link">Filer</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-169">m_Filer</a></span></div>
 <div class="block">The filer that is used to create new source, class, or auxiliary files.</div>
 </div>
 </section>
@@ -689,7 +691,7 @@ emitted to the generated code.</div>
 <section class="detail" id="m_IsMavenActive">
 <h3>m_IsMavenActive</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-164">m_IsMavenActive</a></span></div>
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-175">m_IsMavenActive</a></span></div>
 <div class="block">A flag that indicates whether Maven is active. This is guessed by the
 existence of the option <code><a href="#MAVEN_GOAL">"org.tquadrat.foundation.ap.maven.goal"</a></code>.</div>
 </div>
@@ -699,7 +701,7 @@ existence of the option <code><a href="#MAVEN_GOAL">"org.tquadrat.foundation.ap.
 <section class="detail" id="m_Messager">
 <h3>m_Messager</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/Messager.html" title="class or interface in javax.annotation.processing" class="external-link">Messager</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-171">m_Messager</a></span></div>
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/Messager.html" title="class or interface in javax.annotation.processing" class="external-link">Messager</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-182">m_Messager</a></span></div>
 <div class="block">The
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/Messager.html" title="class or interface in javax.annotation.processing" class="external-link"><code>Messager</code></a>
 that is used to report errors, warnings, and other notices.</div>
@@ -710,7 +712,7 @@ that is used to report errors, warnings, and other notices.</div>
 <section class="detail" id="m_Options">
 <h3>m_Options</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-176">m_Options</a></span></div>
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-187">m_Options</a></span></div>
 <div class="block">The options for this annotation processor.</div>
 </div>
 </section>
@@ -719,7 +721,7 @@ that is used to report errors, warnings, and other notices.</div>
 <section class="detail" id="m_TypeUtils">
 <h3>m_TypeUtils</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/util/Types.html" title="class or interface in javax.lang.model.util" class="external-link">Types</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-181">m_TypeUtils</a></span></div>
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/util/Types.html" title="class or interface in javax.lang.model.util" class="external-link">Types</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-192">m_TypeUtils</a></span></div>
 <div class="block">The implementation of some utility methods for operating on types.</div>
 </div>
 </section>
@@ -736,7 +738,7 @@ that is used to report errors, warnings, and other notices.</div>
 <section class="detail" id="&lt;init&gt;()">
 <h3>APBase</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">protected</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-189">APBase</a></span>()</div>
+<div class="member-signature"><span class="modifiers">protected</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-200">APBase</a></span>()</div>
 <div class="block">Creates a new <code>APBase</code> instance.</div>
 </div>
 </section>
@@ -753,7 +755,7 @@ that is used to report errors, warnings, and other notices.</div>
 <section class="detail" id="addDebugOutput()">
 <h3>addDebugOutput</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-197">addDebugOutput</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-208">addDebugOutput</a></span>()</div>
 <div class="block"><p>Returns the flag that indicates whether some debug
 information should be emitted to the generated code.</p>
 <p>The value is controlled by the value of the annotation processor
@@ -773,7 +775,7 @@ option
 <section class="detail" id="composeMessage(java.lang.CharSequence)">
 <h3>composeMessage</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-206">composeMessage</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/CharSequence.html" title="class or interface in java.lang" class="external-link">CharSequence</a>&nbsp;msg)</span></div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-217">composeMessage</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/CharSequence.html" title="class or interface in java.lang" class="external-link">CharSequence</a>&nbsp;msg)</span></div>
 <div class="block">Adds the name of the annotation processor to the given message.</div>
 <dl class="notes">
 <dt>Parameters:</dt>
@@ -788,7 +790,7 @@ option
 <section class="detail" id="getCompletions(javax.lang.model.element.Element,javax.lang.model.element.AnnotationMirror,javax.lang.model.element.ExecutableElement,java.lang.String)">
 <h3>getCompletions</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Iterable.html" title="class or interface in java.lang" class="external-link">Iterable</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/Completion.html" title="class or interface in javax.annotation.processing" class="external-link">Completion</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-217">getCompletions</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/element/Element.html" title="class or interface in javax.lang.model.element" class="external-link">Element</a>&nbsp;element,
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Iterable.html" title="class or interface in java.lang" class="external-link">Iterable</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/Completion.html" title="class or interface in javax.annotation.processing" class="external-link">Completion</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-228">getCompletions</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/element/Element.html" title="class or interface in javax.lang.model.element" class="external-link">Element</a>&nbsp;element,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/element/AnnotationMirror.html" title="class or interface in javax.lang.model.element" class="external-link">AnnotationMirror</a>&nbsp;annotation,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/element/ExecutableElement.html" title="class or interface in javax.lang.model.element" class="external-link">ExecutableElement</a>&nbsp;member,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;userText)</span></div>
@@ -803,7 +805,7 @@ option
 <section class="detail" id="getElementUtils()">
 <h3>getElementUtils</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/util/Elements.html" title="class or interface in javax.lang.model.util" class="external-link">Elements</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-229">getElementUtils</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/util/Elements.html" title="class or interface in javax.lang.model.util" class="external-link">Elements</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-240">getElementUtils</a></span>()</div>
 <dl class="notes">
 <dt>Specified by:</dt>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/ProcessingEnvironment.html#getElementUtils()" title="class or interface in javax.annotation.processing" class="external-link">getElementUtils</a></code>&nbsp;in interface&nbsp;<code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/ProcessingEnvironment.html" title="class or interface in javax.annotation.processing" class="external-link">ProcessingEnvironment</a></code></dd>
@@ -815,7 +817,7 @@ option
 <section class="detail" id="getFiler()">
 <h3>getFiler</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/Filer.html" title="class or interface in javax.annotation.processing" class="external-link">Filer</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-235">getFiler</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/Filer.html" title="class or interface in javax.annotation.processing" class="external-link">Filer</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-246">getFiler</a></span>()</div>
 <dl class="notes">
 <dt>Specified by:</dt>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/ProcessingEnvironment.html#getFiler()" title="class or interface in javax.annotation.processing" class="external-link">getFiler</a></code>&nbsp;in interface&nbsp;<code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/ProcessingEnvironment.html" title="class or interface in javax.annotation.processing" class="external-link">ProcessingEnvironment</a></code></dd>
@@ -827,7 +829,7 @@ option
 <section class="detail" id="getLocale()">
 <h3>getLocale</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Locale.html" title="class or interface in java.util" class="external-link">Locale</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-241">getLocale</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Locale.html" title="class or interface in java.util" class="external-link">Locale</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-252">getLocale</a></span>()</div>
 <dl class="notes">
 <dt>Specified by:</dt>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/ProcessingEnvironment.html#getLocale()" title="class or interface in javax.annotation.processing" class="external-link">getLocale</a></code>&nbsp;in interface&nbsp;<code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/ProcessingEnvironment.html" title="class or interface in javax.annotation.processing" class="external-link">ProcessingEnvironment</a></code></dd>
@@ -839,7 +841,7 @@ option
 <section class="detail" id="getMessager()">
 <h3>getMessager</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/Messager.html" title="class or interface in javax.annotation.processing" class="external-link">Messager</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-247">getMessager</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/Messager.html" title="class or interface in javax.annotation.processing" class="external-link">Messager</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-258">getMessager</a></span>()</div>
 <dl class="notes">
 <dt>Specified by:</dt>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/ProcessingEnvironment.html#getMessager()" title="class or interface in javax.annotation.processing" class="external-link">getMessager</a></code>&nbsp;in interface&nbsp;<code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/ProcessingEnvironment.html" title="class or interface in javax.annotation.processing" class="external-link">ProcessingEnvironment</a></code></dd>
@@ -851,7 +853,7 @@ option
 <section class="detail" id="getOption(java.lang.String)">
 <h3>getOption</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">protected final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Optional.html" title="class or interface in java.util" class="external-link">Optional</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-259">getOption</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;option)</span></div>
+<div class="member-signature"><span class="modifiers">protected final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Optional.html" title="class or interface in java.util" class="external-link">Optional</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-270">getOption</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;option)</span></div>
 <div class="block">Retrieves the option with the given name from the annotation processors
 startup options.</div>
 <dl class="notes">
@@ -869,7 +871,7 @@ startup options.</div>
 <section class="detail" id="getOptions()">
 <h3>getOptions</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-270">getOptions</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-281">getOptions</a></span>()</div>
 <dl class="notes">
 <dt>Specified by:</dt>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/ProcessingEnvironment.html#getOptions()" title="class or interface in javax.annotation.processing" class="external-link">getOptions</a></code>&nbsp;in interface&nbsp;<code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/ProcessingEnvironment.html" title="class or interface in javax.annotation.processing" class="external-link">ProcessingEnvironment</a></code></dd>
@@ -881,7 +883,7 @@ startup options.</div>
 <section class="detail" id="getSourceVersion()">
 <h3>getSourceVersion</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/SourceVersion.html" title="class or interface in javax.lang.model" class="external-link">SourceVersion</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-276">getSourceVersion</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/SourceVersion.html" title="class or interface in javax.lang.model" class="external-link">SourceVersion</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-287">getSourceVersion</a></span>()</div>
 <dl class="notes">
 <dt>Specified by:</dt>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/ProcessingEnvironment.html#getSourceVersion()" title="class or interface in javax.annotation.processing" class="external-link">getSourceVersion</a></code>&nbsp;in interface&nbsp;<code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/ProcessingEnvironment.html" title="class or interface in javax.annotation.processing" class="external-link">ProcessingEnvironment</a></code></dd>
@@ -893,7 +895,7 @@ startup options.</div>
 <section class="detail" id="getSupportedAnnotationClasses()">
 <h3>getSupportedAnnotationClasses</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">protected abstract</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Collection.html" title="class or interface in java.util" class="external-link">Collection</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/annotation/Annotation.html" title="class or interface in java.lang.annotation" class="external-link">Annotation</a>&gt;&gt;</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-284">getSupportedAnnotationClasses</a></span>()</div>
+<div class="member-signature"><span class="modifiers">protected abstract</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Collection.html" title="class or interface in java.util" class="external-link">Collection</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/annotation/Annotation.html" title="class or interface in java.lang.annotation" class="external-link">Annotation</a>&gt;&gt;</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-295">getSupportedAnnotationClasses</a></span>()</div>
 <div class="block">Returns the classes for the supported annotations.</div>
 <dl class="notes">
 <dt>Returns:</dt>
@@ -906,7 +908,7 @@ startup options.</div>
 <section class="detail" id="getSupportedAnnotationTypes()">
 <h3>getSupportedAnnotationTypes</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Set.html" title="class or interface in java.util" class="external-link">Set</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-289">getSupportedAnnotationTypes</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Set.html" title="class or interface in java.util" class="external-link">Set</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-300">getSupportedAnnotationTypes</a></span>()</div>
 <dl class="notes">
 <dt>Specified by:</dt>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/Processor.html#getSupportedAnnotationTypes()" title="class or interface in javax.annotation.processing" class="external-link">getSupportedAnnotationTypes</a></code>&nbsp;in interface&nbsp;<code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/Processor.html" title="class or interface in javax.annotation.processing" class="external-link">Processor</a></code></dd>
@@ -918,7 +920,7 @@ startup options.</div>
 <section class="detail" id="getSupportedOptions()">
 <h3>getSupportedOptions</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Set.html" title="class or interface in java.util" class="external-link">Set</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-304">getSupportedOptions</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Set.html" title="class or interface in java.util" class="external-link">Set</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-315">getSupportedOptions</a></span>()</div>
 <dl class="notes">
 <dt>Specified by:</dt>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/Processor.html#getSupportedOptions()" title="class or interface in javax.annotation.processing" class="external-link">getSupportedOptions</a></code>&nbsp;in interface&nbsp;<code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/Processor.html" title="class or interface in javax.annotation.processing" class="external-link">Processor</a></code></dd>
@@ -930,7 +932,7 @@ startup options.</div>
 <section class="detail" id="getSupportedSourceVersion()">
 <h3>getSupportedSourceVersion</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/SourceVersion.html" title="class or interface in javax.lang.model" class="external-link">SourceVersion</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-317">getSupportedSourceVersion</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/SourceVersion.html" title="class or interface in javax.lang.model" class="external-link">SourceVersion</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-328">getSupportedSourceVersion</a></span>()</div>
 <dl class="notes">
 <dt>Specified by:</dt>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/Processor.html#getSupportedSourceVersion()" title="class or interface in javax.annotation.processing" class="external-link">getSupportedSourceVersion</a></code>&nbsp;in interface&nbsp;<code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/Processor.html" title="class or interface in javax.annotation.processing" class="external-link">Processor</a></code></dd>
@@ -942,7 +944,7 @@ startup options.</div>
 <section class="detail" id="getTypeUtils()">
 <h3>getTypeUtils</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/util/Types.html" title="class or interface in javax.lang.model.util" class="external-link">Types</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-339">getTypeUtils</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/util/Types.html" title="class or interface in javax.lang.model.util" class="external-link">Types</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-350">getTypeUtils</a></span>()</div>
 <dl class="notes">
 <dt>Specified by:</dt>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/ProcessingEnvironment.html#getTypeUtils()" title="class or interface in javax.annotation.processing" class="external-link">getTypeUtils</a></code>&nbsp;in interface&nbsp;<code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/ProcessingEnvironment.html" title="class or interface in javax.annotation.processing" class="external-link">ProcessingEnvironment</a></code></dd>
@@ -954,12 +956,12 @@ startup options.</div>
 <section class="detail" id="isEnumType(javax.lang.model.type.TypeMirror)">
 <h3>isEnumType</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-345">isEnumType</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/type/TypeMirror.html" title="class or interface in javax.lang.model.type" class="external-link">TypeMirror</a>&nbsp;type)</span></div>
-<div class="block">Determines whether the given instance of
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-356">isEnumType</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/type/TypeMirror.html" title="class or interface in javax.lang.model.type" class="external-link">TypeMirror</a>&nbsp;type)</span></div>
+<div class="block"><p>Determines whether the given instance of
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/type/TypeMirror.html" title="class or interface in javax.lang.model.type" class="external-link"><code>TypeMirror</code></a>
 is for an
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Enum.html" title="class or interface in java.lang" class="external-link"><code>Enum</code></a>
-type.</div>
+type.</p></div>
 <dl class="notes">
 <dt>Specified by:</dt>
 <dd><code><a href="APHelper.html#isEnumType(javax.lang.model.type.TypeMirror)">isEnumType</a></code>&nbsp;in interface&nbsp;<code><a href="APHelper.html" title="interface in org.tquadrat.foundation.ap">APHelper</a></code></dd>
@@ -976,7 +978,7 @@ type.</div>
 <section class="detail" id="init(javax.annotation.processing.ProcessingEnvironment)">
 <h3>init</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-360">init</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/ProcessingEnvironment.html" title="class or interface in javax.annotation.processing" class="external-link">ProcessingEnvironment</a>&nbsp;processingEnv)</span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-371">init</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/ProcessingEnvironment.html" title="class or interface in javax.annotation.processing" class="external-link">ProcessingEnvironment</a>&nbsp;processingEnv)</span></div>
 <dl class="notes">
 <dt>Specified by:</dt>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/Processor.html#init(javax.annotation.processing.ProcessingEnvironment)" title="class or interface in javax.annotation.processing" class="external-link">init</a></code>&nbsp;in interface&nbsp;<code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/Processor.html" title="class or interface in javax.annotation.processing" class="external-link">Processor</a></code></dd>
@@ -988,7 +990,7 @@ type.</div>
 <section class="detail" id="printMessage(javax.tools.Diagnostic.Kind,java.lang.CharSequence)">
 <h3>printMessage</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-385">printMessage</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/Diagnostic.Kind.html" title="class or interface in javax.tools" class="external-link">Diagnostic.Kind</a>&nbsp;kind,
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-396">printMessage</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/Diagnostic.Kind.html" title="class or interface in javax.tools" class="external-link">Diagnostic.Kind</a>&nbsp;kind,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/CharSequence.html" title="class or interface in java.lang" class="external-link">CharSequence</a>&nbsp;msg)</span></div>
 <dl class="notes">
 <dt>Specified by:</dt>
@@ -1003,7 +1005,7 @@ type.</div>
 <section class="detail" id="printMessage(javax.tools.Diagnostic.Kind,java.lang.CharSequence,javax.lang.model.element.Element)">
 <h3>printMessage</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-399">printMessage</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/Diagnostic.Kind.html" title="class or interface in javax.tools" class="external-link">Diagnostic.Kind</a>&nbsp;kind,
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-410">printMessage</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/Diagnostic.Kind.html" title="class or interface in javax.tools" class="external-link">Diagnostic.Kind</a>&nbsp;kind,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/CharSequence.html" title="class or interface in java.lang" class="external-link">CharSequence</a>&nbsp;msg,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/element/Element.html" title="class or interface in javax.lang.model.element" class="external-link">Element</a>&nbsp;element)</span></div>
 <dl class="notes">
@@ -1019,7 +1021,7 @@ type.</div>
 <section class="detail" id="printMessage(javax.tools.Diagnostic.Kind,java.lang.CharSequence,javax.lang.model.element.Element,javax.lang.model.element.AnnotationMirror)">
 <h3>printMessage</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-413">printMessage</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/Diagnostic.Kind.html" title="class or interface in javax.tools" class="external-link">Diagnostic.Kind</a>&nbsp;kind,
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-424">printMessage</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/Diagnostic.Kind.html" title="class or interface in javax.tools" class="external-link">Diagnostic.Kind</a>&nbsp;kind,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/CharSequence.html" title="class or interface in java.lang" class="external-link">CharSequence</a>&nbsp;msg,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/element/Element.html" title="class or interface in javax.lang.model.element" class="external-link">Element</a>&nbsp;element,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/element/AnnotationMirror.html" title="class or interface in javax.lang.model.element" class="external-link">AnnotationMirror</a>&nbsp;annotation)</span></div>
@@ -1036,7 +1038,7 @@ type.</div>
 <section class="detail" id="printMessage(javax.tools.Diagnostic.Kind,java.lang.CharSequence,javax.lang.model.element.Element,javax.lang.model.element.AnnotationMirror,javax.lang.model.element.AnnotationValue)">
 <h3>printMessage</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-427">printMessage</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/Diagnostic.Kind.html" title="class or interface in javax.tools" class="external-link">Diagnostic.Kind</a>&nbsp;kind,
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-438">printMessage</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/Diagnostic.Kind.html" title="class or interface in javax.tools" class="external-link">Diagnostic.Kind</a>&nbsp;kind,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/CharSequence.html" title="class or interface in java.lang" class="external-link">CharSequence</a>&nbsp;msg,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/element/Element.html" title="class or interface in javax.lang.model.element" class="external-link">Element</a>&nbsp;element,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/element/AnnotationMirror.html" title="class or interface in javax.lang.model.element" class="external-link">AnnotationMirror</a>&nbsp;annotation,
@@ -1054,7 +1056,7 @@ type.</div>
 <section class="detail" id="process(java.util.Set,javax.annotation.processing.RoundEnvironment)">
 <h3>process</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public abstract</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-441">process</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Set.html" title="class or interface in java.util" class="external-link">Set</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/element/TypeElement.html" title="class or interface in javax.lang.model.element" class="external-link">TypeElement</a>&gt;&nbsp;annotations,
+<div class="member-signature"><span class="modifiers">public abstract</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-452">process</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Set.html" title="class or interface in java.util" class="external-link">Set</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/element/TypeElement.html" title="class or interface in javax.lang.model.element" class="external-link">TypeElement</a>&gt;&nbsp;annotations,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/RoundEnvironment.html" title="class or interface in javax.annotation.processing" class="external-link">RoundEnvironment</a>&nbsp;roundEnvironment)</span></div>
 <dl class="notes">
 <dt>Specified by:</dt>
@@ -1067,7 +1069,7 @@ type.</div>
 <section class="detail" id="retrieveAnnotatedField(javax.annotation.processing.RoundEnvironment,java.lang.Class)">
 <h3>retrieveAnnotatedField</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">protected final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Optional.html" title="class or interface in java.util" class="external-link">Optional</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/element/VariableElement.html" title="class or interface in javax.lang.model.element" class="external-link">VariableElement</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-459">retrieveAnnotatedField</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/RoundEnvironment.html" title="class or interface in javax.annotation.processing" class="external-link">RoundEnvironment</a>&nbsp;roundEnvironment,
+<div class="member-signature"><span class="modifiers">protected final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Optional.html" title="class or interface in java.util" class="external-link">Optional</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/element/VariableElement.html" title="class or interface in javax.lang.model.element" class="external-link">VariableElement</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-470">retrieveAnnotatedField</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/RoundEnvironment.html" title="class or interface in javax.annotation.processing" class="external-link">RoundEnvironment</a>&nbsp;roundEnvironment,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/annotation/Annotation.html" title="class or interface in java.lang.annotation" class="external-link">Annotation</a>&gt;&nbsp;annotationClass)</span>
                                                           throws <span class="exceptions"><a href="IllegalAnnotationError.html" title="class in org.tquadrat.foundation.ap">IllegalAnnotationError</a></span></div>
 <div class="block"><p>Retrieves the field that is annotated with the given
@@ -1094,7 +1096,7 @@ annotation. The expectation is that there is just one</div>
 <section class="detail" id="retrieveArgumentNames(javax.lang.model.element.ExecutableElement)">
 <h3>retrieveArgumentNames</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/element/Name.html" title="class or interface in javax.lang.model.element" class="external-link">Name</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-526">retrieveArgumentNames</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/element/ExecutableElement.html" title="class or interface in javax.lang.model.element" class="external-link">ExecutableElement</a>&nbsp;method)</span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/element/Name.html" title="class or interface in javax.lang.model.element" class="external-link">Name</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-537">retrieveArgumentNames</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/element/ExecutableElement.html" title="class or interface in javax.lang.model.element" class="external-link">ExecutableElement</a>&nbsp;method)</span></div>
 <div class="block"><p>Retrieves the names of a method's arguments.</p>
 <p>This method will return the names of the arguments as defined only
 if the compiler flag <code>-parameters</code> is set; otherwise, the
@@ -1115,7 +1117,7 @@ arguments are just counted (<code>arg0</code>, <code>arg1</code>, <code>arg2</co
 <section class="detail" id="retrieveGenericTypes(javax.lang.model.type.TypeMirror)">
 <h3>retrieveGenericTypes</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/type/TypeMirror.html" title="class or interface in javax.lang.model.type" class="external-link">TypeMirror</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-541">retrieveGenericTypes</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/type/TypeMirror.html" title="class or interface in javax.lang.model.type" class="external-link">TypeMirror</a>&nbsp;type)</span></div>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/type/TypeMirror.html" title="class or interface in javax.lang.model.type" class="external-link">TypeMirror</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-552">retrieveGenericTypes</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/type/TypeMirror.html" title="class or interface in javax.lang.model.type" class="external-link">TypeMirror</a>&nbsp;type)</span></div>
 <div class="block"><p>Retrieves the generic types for the given type.</p></div>
 <dl class="notes">
 <dt>Specified by:</dt>
@@ -1134,10 +1136,10 @@ arguments are just counted (<code>arg0</code>, <code>arg1</code>, <code>arg2</co
 <section class="detail" id="retrieveInterfaces(javax.lang.model.element.TypeElement,java.util.Set)">
 <h3>retrieveInterfaces</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-571">retrieveInterfaces</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/element/TypeElement.html" title="class or interface in javax.lang.model.element" class="external-link">TypeElement</a>&nbsp;typeElement,
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/ap/APBase.html#line-582">retrieveInterfaces</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/element/TypeElement.html" title="class or interface in javax.lang.model.element" class="external-link">TypeElement</a>&nbsp;typeElement,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Set.html" title="class or interface in java.util" class="external-link">Set</a>&lt;? super <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/lang/model/element/TypeElement.html" title="class or interface in javax.lang.model.element" class="external-link">TypeElement</a>&gt;&nbsp;interfaces)</span></div>
-<div class="block">Retrieves the interfaces are that implemented or extended by the given
-type element.</div>
+<div class="block"><p>Retrieves the interfaces are that implemented or extended
+by the given type element.</p></div>
 <dl class="notes">
 <dt>Specified by:</dt>
 <dd><code><a href="APHelper.html#retrieveInterfaces(javax.lang.model.element.TypeElement,java.util.Set)">retrieveInterfaces</a></code>&nbsp;in interface&nbsp;<code><a href="APHelper.html" title="interface in org.tquadrat.foundation.ap">APHelper</a></code></dd>

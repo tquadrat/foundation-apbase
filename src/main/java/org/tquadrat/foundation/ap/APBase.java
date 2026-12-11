@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2023 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -65,17 +65,17 @@ import org.apiguardian.api.API;
 import org.tquadrat.foundation.annotation.ClassVersion;
 
 /**
- *  The abstract base class for annotation processors for the Foundation
- *  Library.
+ *  <p>{@summary The abstract base class for annotation processors for the
+ *  Foundation Library.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: APBase.java 1151 2025-10-01 21:32:15Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: APBase.java 1309 2026-11-28 09:37:20Z tquadrat $
  *  @since 0.1.0
  *
  *  @UMLGraph.link
  */
-@SuppressWarnings( "UseOfSystemOutOrSystemErr" )
-@ClassVersion( sourceVersion = "$Id: APBase.java 1151 2025-10-01 21:32:15Z tquadrat $" )
+@SuppressWarnings( {"UseOfSystemOutOrSystemErr", "ClassNamePrefixedWithPackageName", "NewClassNamingConvention"} )
+@ClassVersion( sourceVersion = "$Id: APBase.java 1309 2026-11-28 09:37:20Z tquadrat $" )
 @API( status = STABLE, since = "0.1.0" )
 public abstract class APBase implements Processor, APHelper
 {
@@ -83,55 +83,66 @@ public abstract class APBase implements Processor, APHelper
     ====** Constants **========================================================
         \*-----------*/
     /**
-     *  The name for sub-package that holds the generated configuration bean
-     *  classes: {@value}.
-     */
-    public static final String PACKAGE_NAME = "generated";
-
-    /**
-     *  The name of the annotation processor option that enables the emission
-     *  of some debug information into the generated code: {@value}.
+     *  <p>{@summary The name of the annotation processor option that enables
+     *  the emission of some debug information into the generated code: {@value}.}</p>
      */
     public static final String ADD_DEBUG_OUTPUT = "org.tquadrat.foundation.ap.addDebugOutput";
 
     /**
-     *  The name of the annotation processor option for the currently active
-     *  Maven goal: {@value}.
+     *  <p>{@summary The name of the annotation processor option for the
+     *  currently active Maven goal: {@value}.}</p>
      */
     public static final String MAVEN_GOAL = "org.tquadrat.foundation.ap.maven.goal";
 
     /**
-     *  Message: {@value}.
+     *  <p>{@summary Message: {@value}.}</p>
      */
-    public static final String MSG_AnnotationOnlyForFields = "%s: Only fields may be annotated with '%s'";
+    public static final String MSG_AnnotationOnlyForFields = """
+        %1$s: Only fields may be annotated with "%2$s"\
+        """;
 
     /**
-     *  Message: {@value}.
+     *  <p>{@summary Message: {@value}.}</p>
      */
     public static final String MSG_FieldsOnly = "Only allowed for fields";
 
     /**
-     *  The message that indicates the illegal use of an annotation: {@value}.
+     *  <p>{@summary The message that indicates the illegal use of an
+     *  annotation: {@value}.}</p>
      */
-    public static final String MSG_IllegalAnnotationUse = "%s: Illegal use of annotation '%s'";
+    public static final String MSG_IllegalAnnotationUse = """
+        %1$s: Illegal use of annotation "%2$s"\
+        """;
 
     /**
-     *  The message that indicates that more than one element is annotated with
-     *  the given annotation: {@value}.
+     *  <p>{@summary The message that indicates that more than one element is
+     *  annotated with the given annotation: {@value}.}</p>
      */
-    public static final String MSG_MultipleElements = "%1$s: Multiple elements are annotated with '%2$s'";
+    public static final String MSG_MultipleElements = """
+        %1$s: Multiple elements are annotated with "%2$s"\
+        """;
 
     /**
-     *  The message that indicates that more than one field is annotated with
-     *  the given annotation: {@value}.
+     *  <p>{@summary The message that indicates that more than one field is
+     *  annotated with the given annotation: {@value}.}</p>
      */
-    public static final String MSG_MultipleFields = "%1$s: Multiple fields are annotated with '%2$s'";
+    public static final String MSG_MultipleFields = """
+        %1$s: Multiple fields are annotated with "%2$s"\
+        """;
 
     /**
-     *  The message that indicates that a String constant is required:
-     *  {@value}.
+     *  <p>{@summary The message that indicates that a String constant is
+     *  required: {@value}.}</p>
      */
-    public static final String MSG_StringConstantRequired = "'%s' needs to be a String constant";
+    public static final String MSG_StringConstantRequired = """
+        "%1$s" needs to be a String constant\
+        """;
+
+    /**
+     *  <p>{@summary The name for the sub-package that holds generated
+     *  classes: {@value}.}</p>
+     */
+    public static final String PACKAGE_NAME = "generated";
 
         /*------------*\
     ====** Attributes **=======================================================
