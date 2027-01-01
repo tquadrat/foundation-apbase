@@ -12,4 +12,4 @@ The base for my annotation processors.
     </dependency>
     ```
 ---  
-Last updated: 2026-12-31T17:24:48.464164528+01:00[Europe/Berlin]  
+Last updated: 2027-01-01T11:50:29.993730539+01:00[Europe/Berlin]  
